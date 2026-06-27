@@ -1,0 +1,42 @@
+server:
+  port: 8082
+
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/help
+    username: root
+    password: Shumail#1
+    driver-class-name: com.mysql.cj.jdbc.Driver   # optional, lekin safe hai
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+
+
+#  data:
+#    redis:
+#      host: redis-18606.crce281.ap-south-1-3.ec2.cloud.redislabs.com
+#      port: 18606
+#      password: wmDpOouTJLWiEze0e0ybVQoErTWO0VWC
+
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+
+#Spring Security :
+  security:
+    user:
+      name: user
+      password: pass
+
+
+
+
+
